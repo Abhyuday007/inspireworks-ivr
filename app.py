@@ -12,16 +12,16 @@ import plivo
 # ──────────────────────────────────────────────
 # CONFIG  (override via env vars or edit here)
 # ──────────────────────────────────────────────
-AUTH_ID    = os.getenv("PLIVO_AUTH_ID",    "MAYMYZMWEYNMM1YTA2MW")
-AUTH_TOKEN = os.getenv("PLIVO_AUTH_TOKEN", "ZjMwYTI5NmEtMWY2Zi00ZGZkLWEyZGUtZjM5MzZh")
-FROM_NUMBER = os.getenv("PLIVO_FROM",      "918035736861")   # Plivo DID (E.164 without +)
+AUTH_ID    = os.getenv("PLIVO_AUTH_ID",    <Auth_id_provided>)
+AUTH_TOKEN = os.getenv("PLIVO_AUTH_TOKEN", <Auth_token_provided>)
+FROM_NUMBER = os.getenv("PLIVO_FROM",      <Number_provided_by_plivo>)   # Plivo DID (E.164 without +)
 TO_NUMBER   = os.getenv("PLIVO_TO",        "91XXXXXXXXXX")   # <-- replace with your number
 
 # ── OTP: your birthdate in DDMM format ──
 OTP_SECRET  = "2603"   # e.g. 26 March →2650-its my birthday
 
 # ── Placeholder "live associate" number ──
-ASSOCIATE_NUMBER = "916354096698‬"
+ASSOCIATE_NUMBER = <Associate_number> # provided by executive
 
 # ── Publicly accessible MP3 for audio playback ──
 AUDIO_URL = "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
