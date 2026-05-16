@@ -43,11 +43,11 @@ re-prompt   Level 1: Language
 
 | Key | Value |
 |-----|-------|
-| Auth ID | `MAYMYZMWEYNMM1YTA2MW` |
-| Auth Token | `ZjMwYTI5NmEtMWY2Zi00ZGZkLWEyZGUtZjM5MzZh` |
-| Plivo Number | `+91 80 3573 6861` (use as `918035736861`) |
+| Auth ID | <Auth_ID>|
+| Auth Token | <Auth_Token> |
+| Plivo Number | <Plivo_Number>  |
 
-> ⚠️ These are **live credentials**. Do not commit them to a public repo.
+
 > Use environment variables in production (see below).
 
 ---
@@ -71,16 +71,16 @@ pip install -r requirements.txt
 ### 3. Configure your target phone number
 
 Edit **`app.py`** and set `TO_NUMBER` to your phone number in E.164 format  
-(e.g. `"919876543210"` for +91 98765 43210):
+(e.g. `<My_Number> for <My_Number> ):
 
 ```python
-TO_NUMBER = "917977781068"   # ← your number here
+TO_NUMBER = <My_Number>   # ← your number here
 ```
 
 Or pass it as an environment variable:
 
 ```bash
-export PLIVO_TO=919876543210
+export PLIVO_TO=<Plivo_Number>
 ```
 
 ### 4. (Optional) Override OTP
@@ -129,9 +129,9 @@ curl https://abc123.ngrok-free.app/call
 ## Environment Variables (production)
 
 ```bash
-export PLIVO_AUTH_ID=MAYMYZMWEYNMM1YTA2MW
-export PLIVO_AUTH_TOKEN=ZjMwYTI5NmEtMWY2Zi00ZGZkLWEyZGUtZjM5MzZh
-export PLIVO_FROM=918035736861
+export PLIVO_AUTH_ID=<Auth_ID>
+export PLIVO_AUTH_TOKEN=<Auth_Token>
+export PLIVO_FROM=<Plivo_Number>
 export PLIVO_TO=91XXXXXXXXXX
 export PORT=5000
 ```
